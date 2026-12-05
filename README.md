@@ -7,7 +7,7 @@ This project models and predicts hospital bed occupancy using probabilistic simu
 The system is implemented in two forms:
 
 * **CLI (Command-Line Tool):** Runs simulations and displays graphs locally
-* **Web Application:** Allows users to upload data and visualize results interactively
+* **Web Application:** Allows users to upload data and visualize results interactively - not deployed yet.
 
 ---
 
