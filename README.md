@@ -4,7 +4,7 @@
 
 This project models and predicts hospital bed occupancy using probabilistic simulation. It uses historical admission and discharge data to estimate future occupancy trends, identify potential overflow situations, and support capacity planning decisions.
 
-The system is implemented in two forms:
+The system was meant to be implemented in two forms:
 
 * **CLI (Command-Line Tool):** Runs simulations and displays graphs locally
 * **Web Application:** Allows users to upload data and visualize results interactively - not deployed yet.
